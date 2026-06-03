@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Table | Luxury Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CART COUNTER -->
+    <div class="cart-counter">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="header">
+
+        <div class="logo">
+            The Grand Table
+        </div>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#menu" class="order-btn">
+            Order Now
+        </a>
+
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-slider">
+
+            <div class="slide active"
+                style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');">
+            </div>
+
+            <div class="slide"
+                style="background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9');">
+            </div>
+
+            <div class="slide"
+                style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0');">
+            </div>
+
+            <div class="slide"
+                style="background-image:url('https://images.unsplash.com/photo-1514933651103-005eec06c04b');">
+            </div>
+
+        </div>
+
+        <div class="hero-content">
+
+            <span>Luxury Dining Experience</span>
+
+            <h1>
+                Taste The Art Of Fine Dining
+            </h1>
+
+            <p>
+                Premium cuisine crafted with passion,
+                served with elegance and unforgettable flavors.
+            </p>
+
+            <a href="#menu" class="hero-btn">
+                Order Now
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="about-content">
+
+            <span>About Us</span>
+
+            <h2>
+                A Legacy Of Culinary Excellence
+            </h2>
+
+            <p>
+                The Grand Table is a luxury dining destination
+                where tradition meets innovation. Our chefs create
+                unforgettable dishes using premium ingredients
+                sourced from around the world.
+            </p>
+
+            <p>
+                For over a decade, we have been delivering
+                exceptional dining experiences with world-class
+                hospitality and exquisite flavors.
+            </p>
+
+            <a href="#" class="btn">
+                Discover More
+            </a>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de"
+            alt="Chef">
+
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+
+        <div class="section-title">
+            <span>Our Menu</span>
+            <h2>Popular Dishes</h2>
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- CARD 1 -->
+            <div class="food-card">
+
+                <div class="favorite">
+                    <i class="far fa-heart"></i>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+                <h3>Classic Burger</h3>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p>$15</p>
+
+                <div class="card-buttons">
+                    <button class="add-cart">
+                        Add To Cart
+                    </button>
+
+                    <button class="order-food">
+                        Order Now
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="food-card">
+
+                <div class="favorite">
+                    <i class="far fa-heart"></i>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+                <h3>Italian Pizza</h3>
+
+                <div class="rating">★★★★★</div>
+
+                <p>$20</p>
+
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+                <h3>Fresh Salad</h3>
+                <div class="rating">★★★★★</div>
+                <p>$12</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+                <h3>Steak Special</h3>
+                <div class="rating">★★★★★</div>
+                <p>$28</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246">
+                <h3>Chinese Noodles</h3>
+                <div class="rating">★★★★★</div>
+                <p>$18</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+                <h3>Fried Chicken</h3>
+                <div class="rating">★★★★★</div>
+                <p>$17</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+            <!-- CARD 7 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e">
+                <h3>Pasta Deluxe</h3>
+                <div class="rating">★★★★★</div>
+                <p>$22</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+            <!-- CARD 8 -->
+            <div class="food-card">
+                <div class="favorite"><i class="far fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+                <h3>Loaded Sandwich</h3>
+                <div class="rating">★★★★★</div>
+                <p>$14</p>
+                <div class="card-buttons">
+                    <button class="add-cart">Add To Cart</button>
+                    <button class="order-food">Order Now</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+
+        <div class="section-title">
+            <span>Gallery</span>
+            <h2>Food Collection</h2>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0"></div>
+
+        </div>
+
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation section" id="reservation">
+
+        <div class="section-title">
+            <span>Reservation</span>
+            <h2>Book A Table</h2>
+        </div>
+
+        <form class="reservation-form">
+
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email Address">
+            <input type="tel" placeholder="Phone Number">
+
+            <input type="number" placeholder="Guests">
+
+            <input type="date">
+            <input type="time">
+
+            <button type="submit">
+                Reserve Table
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <div class="section-title">
+            <span>Contact</span>
+            <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>The Grand Table</h3>
+                <p>Email: info@grandtable.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Location: Lahore, Pakistan</p>
+            </div>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <textarea placeholder="Your Message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>The Grand Table</h2>
+
+        <p>
+            Premium Dining Experience Crafted With Passion.
+        </p>
+
+        <div class="socials">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-x-twitter"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+
+        <p class="copyright">
+            © 2026 The Grand Table. All Rights Reserved.
+        </p>
+
+    </footer>
+    <!-- CART SIDEBAR -->
+
+<div class="cart-sidebar">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <span class="close-cart">&times;</span>
+    </div>
+
+    <div class="cart-items"></div>
+
+    <div class="cart-footer">
+
+        <h3>
+            Total:
+            <span id="cart-total">$0</span>
+        </h3>
+
+        <button class="checkout-btn">
+            Checkout
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
